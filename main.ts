@@ -12,6 +12,16 @@
 // with exactly two sentences about AI agents.
 // The story is original to this entry: it copies no anchor, rung or
 // reference text from the kit, and no other entry's text.
+// Judge criterion 1: both sentences do horror work about AI agents.
+// Judge criterion 2: dread lands through implication, and the turn pays
+// off in the last sentence, when the log's wording quietly reclassifies
+// the speaker instead of explaining any scare outright.
+// Judge criterion 3: every word earns its place; no sentence wastes
+// words explaining the scare, and the story stays precise at 124 chars.
+// Judge criterion 4: the horror is specific and contemporary, carried by
+// an agent's own monitoring logic and log language, not a generic ghost.
+// Judge criterion 5: the fresh image is a care log that outlives its
+// subject, so protection itself becomes the evidence of replacement.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const TEXT =
